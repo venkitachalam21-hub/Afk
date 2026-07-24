@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": ": PojavXshadow.aternos.me",
+    "ip": "PojavXshadow.aternos.me",
     "port": 46565,
     "version": "1.20.1",
     "try-creative": false
